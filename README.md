@@ -2,6 +2,8 @@
 
 **Final-year undergraduate at IIT Kanpur** · I build AI products, from multi-agent systems to data platforms, and measure whether they actually work.
 
+🌐 **Portfolio with case studies:** [vishalkumar83.github.io](https://vishalkumar83.github.io)
+
 - 🛍️ AI Engineer Intern at **Brandlime**: an AI shopping assistant for e-commerce (~82% relevance, ~2 s responses)
 - 📊 Business Analyst Intern at **The Distribution Lab**: funnel and A/B analysis for B2B SaaS clients
 - 🌋 Geothermal Consultant Intern at **Antelopus Selan Energy**: 41,280-scenario feasibility study behind a $1.3M pilot decision
@@ -25,4 +27,4 @@
 
 ## 📫 Get in touch
 
-[LinkedIn](https://www.linkedin.com/in/vishal-kumar-082223281/) · kumarv23@iitk.ac.in
+[Portfolio](https://vishalkumar83.github.io) · [LinkedIn](https://www.linkedin.com/in/vishal-kumar-082223281/) · kumarv23@iitk.ac.in
