@@ -2,7 +2,9 @@
 
 **Final-year undergraduate at IIT Kanpur** · I build AI products, from multi-agent systems to data platforms, and measure whether they actually work.
 
-🌐 **Portfolio with case studies:** [vishalkumar83.github.io](https://vishalkumar83.github.io)
+<a href="https://vishalkumar83.github.io"><img src="https://vishalkumar83.github.io/og.png" alt="Vishal Kumar · AI product portfolio" width="100%"></a>
+
+🌐 **[See my portfolio →](https://vishalkumar83.github.io)** 7 case studies, each with the problem, the decisions I made and the measured result.
 
 - 🛍️ AI Engineer Intern at **Brandlime**: an AI shopping assistant for e-commerce (~82% relevance, ~2 s responses)
 - 📊 Business Analyst Intern at **The Distribution Lab**: funnel and A/B analysis for B2B SaaS clients
