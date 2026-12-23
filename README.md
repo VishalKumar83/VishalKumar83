@@ -5,7 +5,6 @@
 - 🛍️ AI Engineer Intern at **Brandlime**: an AI shopping assistant for e-commerce (~82% relevance, ~2 s responses)
 - 📊 Business Analyst Intern at **The Distribution Lab**: funnel and A/B analysis for B2B SaaS clients
 - 🌋 Geothermal Consultant Intern at **Antelopus Selan Energy**: 41,280-scenario feasibility study behind a $1.3M pilot decision
-- ☕ Founding team at **[WorkCafes.in](https://workcafes.in)**: cafe discovery for remote workers, 4,300+ visitors
 
 ## 🚀 Featured projects
 
