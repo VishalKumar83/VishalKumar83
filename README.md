@@ -15,7 +15,7 @@
 | [**Autonomous AI Due Diligence**](https://github.com/VishalKumar83/autonomous-vc-firm) | 7 agents research a startup pitch and give an investment view | Schema-validated hand-offs, human review layer, 20-case evaluation |
 | [**SolarSaathi**](https://github.com/VishalKumar83/SolarSaathi) | Rooftop-solar advisor for Indian homes | ML yield model, PM Surya Ghar subsidy and payback, RAG assistant |
 
-**More:** [Quant market-making pipeline](https://github.com/VishalKumar83/quant-market-making-pipeline) · [Customer churn with XGBoost](https://github.com/VishalKumar83/customer-churn-prediction-xgboost) · [Credit card fraud detection](https://github.com/VishalKumar83/credit-card-fraud-detection) · [AI interview simulator](https://github.com/VishalKumar83/ai-interview-simulator) · [Data, product & AI portfolio](https://github.com/VishalKumar83/data-product-ai-portfolio)
+**More:** [Customer churn with XGBoost](https://github.com/VishalKumar83/customer-churn-prediction-xgboost) · [Credit card fraud detection](https://github.com/VishalKumar83/credit-card-fraud-detection) · [AI interview simulator](https://github.com/VishalKumar83/ai-interview-simulator) · [Data, product & AI portfolio](https://github.com/VishalKumar83/data-product-ai-portfolio)
 
 ## 🧰 Tools I use
 
